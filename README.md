@@ -1,2 +1,0 @@
-# goblin-shop
-game
